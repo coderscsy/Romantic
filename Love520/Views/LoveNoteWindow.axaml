@@ -1,0 +1,56 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="Love520.Views.LoveNoteWindow"
+        Width="210" Height="140"
+        CanResize="False"
+        ShowInTaskbar="False"
+        WindowDecorations="None"
+        Background="Transparent"
+        TransparencyLevelHint="Transparent"
+        Topmost="True"
+        Title="💕">
+    <Grid>
+        <Border Name="Card"
+                Width="170" Height="100"
+                HorizontalAlignment="Center"
+                VerticalAlignment="Center"
+                Background="White"
+                CornerRadius="2"
+                BoxShadow="0 6 18 0 #66000000"
+                RenderTransformOrigin="50%,50%">
+            <Border.RenderTransform>
+                <RotateTransform Angle="0" />
+            </Border.RenderTransform>
+            <Grid RowDefinitions="34,*">
+                <Border Grid.Row="0" Name="StripBorder" Background="#FF7AA8">
+                    <Grid ColumnDefinitions="*,Auto">
+                        <TextBlock Grid.Column="0"
+                                   Text=" 💕 "
+                                   Foreground="White"
+                                   FontSize="13"
+                                   VerticalAlignment="Center"
+                                   Margin="8,0,0,0" />
+                        <StackPanel Grid.Column="1"
+                                    Orientation="Horizontal"
+                                    Spacing="6"
+                                    Margin="0,0,8,0"
+                                    VerticalAlignment="Center">
+                            <TextBlock Text="—" Foreground="White" FontSize="13" />
+                            <TextBlock Text="□" Foreground="White" FontSize="12" />
+                            <TextBlock Text="×" Foreground="White" FontSize="14" />
+                        </StackPanel>
+                    </Grid>
+                </Border>
+                <TextBlock Grid.Row="1"
+                           Name="MessageText"
+                           Text="多喝水"
+                           FontSize="17"
+                           FontWeight="Bold"
+                           Foreground="#2A2A2A"
+                           FontFamily="Microsoft YaHei, PingFang SC, Inter"
+                           HorizontalAlignment="Center"
+                           VerticalAlignment="Center" />
+            </Grid>
+        </Border>
+    </Grid>
+</Window>
