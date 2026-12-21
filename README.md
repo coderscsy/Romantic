@@ -19,3 +19,9 @@ dotnet run --project Love520.Desktop -c Release
 ---
 
 爱你老己,明天见 ❤
+
+## MITNC-1.0 license notice
+
+Original work owned by coderscsy is licensed under [MIT + NO CLAUDE (MITNC-1.0)](LICENSE). Third-party components and assets retain their original licenses and notices. Permissions already granted for earlier releases remain in effect.
+
+MITNC-1.0 是包含 Anthropic 排除条款的自定义源码可用许可证，并非标准 MIT 或 OSI 认可的开源许可证。SPDX 标识为 `LicenseRef-MITNC-1.0`。第三方代码与素材保留原许可；本次变更不撤销先前版本已授予的权利。
